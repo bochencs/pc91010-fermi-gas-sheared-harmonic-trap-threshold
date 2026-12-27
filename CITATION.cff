@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "The Unrestricted High-Temperature Threshold for a Sheared Harmonic Trap (PC-91010)"
+message: "If you use this proof or verification code, please cite this repository."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-27
+license: CC-BY-4.0
